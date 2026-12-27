@@ -1,0 +1,13 @@
+---
+import { SCRAMBLED_EMAIL } from '../consts';
+---
+
+<a data-email={SCRAMBLED_EMAIL}>Email me (needs JavaScript)</a>
+
+<script>
+	document.querySelectorAll<HTMLAnchorElement>('a[data-email]').forEach((link) => {
+		const address = atob(link.dataset.email ?? '').split('').reverse().join('');
+		link.href = 'mailto:' + address;
+		link.textContent = address;
+	});
+</script>

@@ -1,10 +1,12 @@
 ---
+import Email from './Email.astro';
 import { CONTACT_LINKS, SITE_TITLE } from '../consts';
 ---
 
 <footer>
 	<div>
 		<span>© {new Date().getFullYear()} {SITE_TITLE}</span>
+		<Email />
 		{CONTACT_LINKS.map(({ label, href }) => <a href={href}>{label}</a>)}
 	</div>
 </footer>
