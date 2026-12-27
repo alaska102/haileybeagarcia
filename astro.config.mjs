@@ -7,5 +7,9 @@ import icon from "astro-icon";
 // https://astro.build/config
 export default defineConfig({
   site: 'https://haileybeagarcia.com',
+  redirects: {
+    '/experience': '/#experiences',
+    '/favorites': '/#favorites',
+  },
   integrations: [mdx(), sitemap(), icon()]
 });
