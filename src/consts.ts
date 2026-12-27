@@ -5,8 +5,8 @@ export const SITE_TITLE = 'Hailey Garcia';
 export const SITE_DESCRIPTION = 'come learn a bit more about me ;)!';
 
 export const CONTACT_LINKS = [
-	{ label: 'LinkedIn', href: 'https://www.linkedin.com/in/haileyg102/' },
-	{ label: 'GitHub', href: 'https://github.com/alaska102' },
+	{ emoji: '💼', label: 'LinkedIn', href: 'https://www.linkedin.com/in/haileyg102/' },
+	{ emoji: '👩🏻‍💻', label: 'GitHub', href: 'https://github.com/alaska102' },
 ];
 
 // Reversed, then base64, so scrapers don't find a plain address. Email.astro decodes it in the browser.

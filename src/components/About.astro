@@ -9,9 +9,9 @@ import { CONTACT_LINKS } from '../consts';
 <p>I'm also a researcher at UC Berkeley, studying how AI is used in child welfare.</p>
 <p>I graduated from UC Berkeley in 2025 with degrees in Electrical Engineering and Computer Science and Business Administration through the <a href="https://met.berkeley.edu/">Management, Entrepreneurship, and Technology Program</a>. I also taught ESPM 198: Environmentalists of Color with the <a href="https://scecberkeley.wixsite.com/scec">Students of Color Environmental Collective</a>.</p>
 <p>Outside of work, I love to read (<a href="#favorites">check my favorites out!</a>), hike, and try out new cafes.</p></div>
-<aside><h2>Reach out</h2><ul>
-<li><Email /></li>
-{CONTACT_LINKS.map(({ label, href }) => <li><a href={href}>{label}</a></li>)}
+<aside><h2>Reach out ✨</h2><ul>
+<li>💌 <Email /></li>
+{CONTACT_LINKS.map(({ emoji, label, href }) => <li>{emoji} <a href={href}>{label}</a></li>)}
 </ul></aside></div></section>
 
 <style>
