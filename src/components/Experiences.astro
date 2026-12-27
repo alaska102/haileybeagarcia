@@ -1,0 +1,106 @@
+---
+const jobs = [
+	{ dates: "2025 – now", company: "Intuit", title: "Rotational Product Manager", summary: "AI products for TurboTax and Intuit Accountant Suite" },
+	{ dates: "2024 – now", company: "UC Berkeley", title: "Researcher", summary: "How AI is used in child welfare" },
+	{ dates: "2024", company: "Duolingo", title: "Associate Product Management Intern", summary: "Friends features and notifications" },
+	{ dates: "2023", company: "EY-Parthenon", title: "Summer Associate, Software Strategy Group", summary: "Software due diligence" },
+	{ dates: "2022", company: "Meta", title: "Software Engineering Intern", summary: "Built Carbon Calc, a carbon footprint web app" },
+];
+
+const community = [
+	{ name: "ESPM 198: Environmentalists of Color", role: "lead facilitator" },
+	{ name: "FairAir", role: "air quality monitors connected to street lamps" },
+	{ name: "Latinx and the Environment Initiative", role: "operations intern" },
+	{ name: "Rewriting the Code", role: "Latinas de RTC leader" },
+	{ name: "Hispanic Engineers and Scientists", role: "director of student retention" },
+];
+
+const awards = [
+	"Regents' and Chancellor's Scholar",
+	"Kleiner Perkins Engineering Fellow",
+	"Accel Scholar",
+	"Management Leadership for Tomorrow Fellow",
+	"Code2040 Fellow",
+	"D.E. Shaw Latitude and Bloomberg Tech Lab Fellow",
+	"Eugene L. Lawler Prize",
+];
+---
+
+<section class="band" id="experiences">
+	<div class="in">
+		<h2>Experiences</h2>
+		{jobs.map(({ dates, company, title, summary }) => (
+			<div class="job">
+				<span>{dates}</span>
+				<div>
+					<h3>{company}<small>{title}</small></h3>
+					<p>{summary}</p>
+				</div>
+			</div>
+		))}
+		<div class="two">
+			<div>
+				<h3>Community and projects</h3>
+				<ul>{community.map(({ name, role }) => <li><b>{name}</b>, {role}</li>)}</ul>
+			</div>
+			<div>
+				<h3>Fellowships and awards</h3>
+				<ul>{awards.map((award) => <li>{award}</li>)}</ul>
+			</div>
+		</div>
+	</div>
+</section>
+
+<style>
+	#experiences {
+		background:var(--field);
+	}
+	#experiences h2 {
+		margin-bottom:12px;
+	}
+	.job {
+		display: grid;
+		grid-template-columns: 150px minmax(0,1fr);
+		gap: 4px 28px;
+		padding: 24px 0;
+		border-top:1px solid var(--line);
+	}
+	.job>span {
+		color: var(--soft);
+		font-weight:600;
+	}
+	.job p {
+		margin:6px 0 0;
+	}
+	.job h3 small {
+		display: block;
+		font-size: 16px;
+		font-weight: 400;
+		color:var(--soft);
+	}
+	@media(max-width:600px) {
+		.job {
+			grid-template-columns:minmax(0,1fr);
+		}
+	}
+	.two {
+		display: grid;
+		grid-template-columns: repeat(2,minmax(0,1fr));
+		gap: 28px clamp(28px,5vw,64px);
+		border-top: 1px solid var(--line);
+		padding-top: 28px;
+		margin-top:8px;
+	}
+	.two ul {
+		margin: 10px 0 0;
+		padding-left:1.1em;
+	}
+	.two li {
+		margin:6px 0;
+	}
+	@media(max-width:700px) {
+		.two {
+			grid-template-columns:minmax(0,1fr);
+		}
+	}
+</style>

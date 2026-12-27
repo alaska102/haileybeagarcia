@@ -1,1 +1,56 @@
-<nav aria-label="Main"><div><a href="#about">Hailey Garcia</a><a href="#about">About</a><a href="#experiences">Experiences</a><a href="#favorites">Favorites</a></div></nav>
+---
+import { SITE_TITLE } from '../consts';
+
+const links = [
+	{ href: '#about', label: 'About' },
+	{ href: '#experiences', label: 'Experiences' },
+	{ href: '#favorites', label: 'Favorites' },
+];
+---
+
+<nav aria-label="Main">
+	<div>
+		<a href="#about">{SITE_TITLE}</a>
+		{links.map(({ href, label }) => <a href={href}>{label}</a>)}
+	</div>
+</nav>
+
+<style>
+	nav {
+		position: sticky;
+		top: 0;
+		z-index: 2;
+		background: var(--bg);
+		border-bottom: 1px solid var(--line);
+		padding:0 max(5vw,20px);
+	}
+	nav div {
+		max-width: 1000px;
+		margin: auto;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0 22px;
+		align-items:center;
+	}
+	nav a {
+		color: var(--ink);
+		text-decoration: none;
+		padding: 12px 0;
+		font-weight:600;
+	}
+	nav a:first-child {
+		margin-right: auto;
+		font-weight:800;
+	}
+	nav a:hover {
+		color:var(--rose);
+	}
+	@media(max-width:520px) {
+		nav a:first-child {
+			display:none;
+		}
+		nav div {
+			justify-content:space-between;
+		}
+	}
+</style>

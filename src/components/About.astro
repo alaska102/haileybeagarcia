@@ -1,0 +1,48 @@
+---
+import { CONTACT_LINKS } from '../consts';
+---
+
+<section class="band" id="about"><div class="in"><div>
+<p>My name is Hailey Garcia. I'm a product manager at Intuit, working on TurboTax.</p>
+<p>I'm from the Bay Area, and growing up, I saw firsthand the implications of technology and the "Silicon Valley mindset" on my community. I'm passionate about using technology to empower marginalized communities rather than harm them, and I'm particularly interested in the intersection of race and the environment.</p>
+<p>I'm also a researcher at UC Berkeley, studying how AI is used in child welfare.</p>
+<p>I graduated from UC Berkeley in 2025 with degrees in Electrical Engineering and Computer Science and Business Administration through the <a href="https://met.berkeley.edu/">Management, Entrepreneurship, and Technology Program</a>. I also taught ESPM 198: Environmentalists of Color with the <a href="https://scecberkeley.wixsite.com/scec">Students of Color Environmental Collective</a>.</p>
+<p>Outside of work, I love to read (<a href="#favorites">check my favorites out!</a>), hike, and try out new cafes.</p></div>
+<aside><h2>Reach out</h2><ul>
+{CONTACT_LINKS.map(({ label, href }) => <li><a href={href}>{label}</a></li>)}
+</ul></aside></div></section>
+
+<style>
+	#about .in {
+		display: grid;
+		grid-template-columns: minmax(0,1.7fr) minmax(0,1fr);
+		gap: clamp(28px,5vw,72px);
+		align-items:start;
+	}
+	#about p:first-child {
+		font-size: clamp(21px,2.6vw,26px);
+		line-height:1.4;
+	}
+	aside {
+		background: var(--field);
+		border-radius: 18px;
+		padding:22px 24px;
+	}
+	aside h2 {
+		font-size: 20px;
+		margin-bottom:10px;
+	}
+	aside ul {
+		margin: 0;
+		padding: 0;
+		list-style:none;
+	}
+	aside li {
+		padding:8px 0;
+	}
+	@media(max-width:700px) {
+		#about .in {
+			grid-template-columns:minmax(0,1fr);
+		}
+	}
+</style>

@@ -1,0 +1,83 @@
+---
+const lists = [
+	{
+		title: "Thinkers",
+		items: [
+			{ name: "Ruha Benjamin", note: "technology, race, and gender", href: "https://www.ruhabenjamin.com/" },
+			{ name: "Timnit Gebru", note: "AI ethics and algorithmic bias", href: "https://www.dair-institute.org/" },
+			{ name: "Leah Thomas", note: "intersectional environmentalism", href: "https://leahthomas.com/" },
+			{ name: "Elizabeth Hinton", note: "poverty and racial inequality", href: "https://history.yale.edu/people/elizabeth-hinton" },
+			{ name: "Ursula K. Le Guin", note: "science fiction and the meaning of utopia", href: "https://www.ursulakleguin.com/" },
+			{ name: "Ava DuVernay", note: "filmmaker and activist", href: "https://www.womenshistory.org/education-resources/biographies/ava-duvernay" },
+		],
+	},
+	{
+		title: "Books",
+		items: [
+			{ name: "Grief Is for People", note: "Sloane Crosley", href: "https://us.macmillan.com/books/9780374609849/griefisforpeople" },
+			{ name: "Invisible Women", note: "Caroline Criado Perez", href: "https://carolinecriadoperez.com/book/invisible-women/" },
+			{ name: "For Brown Girls with Sharp Edges and Tender Hearts", note: "Prisca Dorcas Mojica Rodríguez", href: "https://www.hachettebookgroup.com/titles/prisca-dorcas-mojica-rodriguez/for-brown-girls-with-sharp-edges-and-tender-hearts/9781541674868/?lens=seal-press" },
+			{ name: "So You Want to Talk About Race", note: "Ijeoma Oluo", href: "https://www.hachettebookgroup.com/titles/ijeoma-oluo/so-you-want-to-talk-about-race/9781580058827/?lens=seal-press" },
+			{ name: "The Seed Keeper", note: "Diane Wilson", href: "https://milkweed.org/book/the-seed-keeper" },
+			{ name: "Techno-Fix", note: "Joyce and Michael Huesemann", href: "https://books.google.com/books/about/Techno_Fix.html?id=bHOS4sITc3wC" },
+		],
+	},
+	{
+		title: "Restaurants",
+		items: [
+			{ name: "Tam's Cuisine of China", note: "Pacifica, CA", href: "https://www.tamscuisine.com/" },
+			{ name: "La Rustica", note: "Seattle, WA", href: "https://larusticaseattle.com/" },
+			{ name: "S'MAC", note: "New York, NY", href: "https://www.eatsmac.com/" },
+			{ name: "Ikea", note: "Anywhere 💖", href: "https://www.ikea.com/" },
+		],
+	},
+];
+---
+
+<section class="band" id="favorites">
+	<div class="in">
+		<h2>A few of my favorite things</h2>
+		<div class="fav">
+			{lists.map(({ title, items }) => (
+				<div>
+					<h3>{title}</h3>
+					<ul>
+						{items.map(({ name, note, href }) => (
+							<li><a href={href}>{name}</a><span>{note}</span></li>
+						))}
+					</ul>
+				</div>
+			))}
+		</div>
+	</div>
+</section>
+
+<style>
+	#favorites h2 {
+		margin-bottom:26px;
+	}
+	.fav {
+		display: grid;
+		grid-template-columns: repeat(3,minmax(0,1fr));
+		gap:34px clamp(24px,4vw,52px);
+	}
+	.fav ul {
+		list-style: none;
+		margin: 12px 0 0;
+		padding:0;
+	}
+	.fav li {
+		padding: 9px 0;
+		line-height:1.45;
+	}
+	.fav li span {
+		display: block;
+		color: var(--soft);
+		font-size:15px;
+	}
+	@media(max-width:760px) {
+		.fav {
+			grid-template-columns:minmax(0,1fr);
+		}
+	}
+</style>

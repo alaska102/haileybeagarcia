@@ -1,1 +1,31 @@
-<footer><div><span>© {new Date().getFullYear()} Hailey Garcia</span><a href="mailto:hailey.garcia102@gmail.com">hailey.garcia102@gmail.com</a><a href="https://www.linkedin.com/in/haileyg102/">LinkedIn</a><a href="https://github.com/alaska102">GitHub</a></div></footer>
+---
+import { CONTACT_LINKS, SITE_TITLE } from '../consts';
+---
+
+<footer>
+	<div>
+		<span>© {new Date().getFullYear()} {SITE_TITLE}</span>
+		{CONTACT_LINKS.map(({ label, href }) => <a href={href}>{label}</a>)}
+	</div>
+</footer>
+
+<style>
+	footer {
+		background: #4d3553;
+		color: #fbeef2;
+		padding:34px max(5vw,20px);
+	}
+	footer div {
+		max-width: 1000px;
+		margin: auto;
+		display: flex;
+		flex-wrap: wrap;
+		gap:8px 26px;
+	}
+	footer a {
+		color:#ffc4d3;
+	}
+	footer span {
+		margin-right:auto;
+	}
+</style>

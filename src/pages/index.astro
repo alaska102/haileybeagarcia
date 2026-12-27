@@ -1,51 +1,27 @@
 ---
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import About from '../components/About.astro';
+import Experiences from '../components/Experiences.astro';
+import Favorites from '../components/Favorites.astro';
 import Footer from '../components/Footer.astro';
 import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 ---
 
 <!doctype html>
 <html lang="en">
-<head>
-<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-</head>
-<body>
-<Header />
-<header><h1>hi there!</h1>
-<svg viewBox="0 0 1200 480" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of the sun setting over the ocean and coastal hills, with a small fairy and a trail of sparkles">
-<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeb0c0"/><stop offset="1" stop-color="#ffdcc2"/></linearGradient><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d98ba2"/><stop offset="1" stop-color="#8d5f8c"/></linearGradient><clipPath id="c"><rect width="1200" height="292"/></clipPath></defs>
-<rect width="1200" height="480" fill="url(#s)"/><circle cx="770" cy="270" r="92" fill="#fff1d6" clip-path="url(#c)"/>
-<path d="M0 292h1200v188H0z" fill="url(#w)"/><path d="M690 306h160M712 324h118M730 343h82M745 362h50" stroke="#ffe3c9" stroke-width="7" stroke-linecap="round" opacity=".85"/>
-<path d="M1200 170C1120 176 1080 214 1020 238S900 276 850 292h350z" fill="#b9789a"/><path d="M1200 170c-60 4-92 26-126 46 60-8 90 6 126 0z" fill="#d695a9"/>
-<path d="M1200 262c-90 4-130 52-210 84s-170 50-250 134h460z" fill="#74506f"/><path d="M1200 262c-64 3-103 28-146 54 60-12 100-4 146-22z" fill="#96698a"/>
-<path d="M0 352c90-16 150 10 240 40s210 34 330 88H0z" fill="#4d3553"/><path d="M0 352c60-11 107-3 158 13-60 0-104 6-158 22z" fill="#6d4c70"/>
-<path d="M90 480c60-52 40-70 96-92" stroke="#e7b7b9" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="2 17"/>
-<g fill="#fff4e4" opacity=".6"><path d="M880 268c30-16 60-6 80-12s60-14 90 0 80 2 150 8v22H872c-10-4-6-14 8-18z"/></g>
-<g fill="#fffaf0"><path d="M452 262l5 14 14 5-14 5-5 14-5-14-14-5 14-5zM508 224l4 11 11 4-11 4-4 11-4-11-11-4 11-4zM400 300l3 8 8 3-8 3-3 8-3-8-8-3 8-3zM556 190l3 8 8 3-8 3-3 8-3-8-8-3 8-3zM350 322l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g>
-<g transform="translate(610 150) rotate(14)"><path d="M-4 14C-46-26-66 0-48 22s34 10 44 0zM-4 18c-36 6-40 34-22 38s22-20 24-34z" fill="#d9f0e4" opacity=".92"/><path d="M4 14C34-34 58-14 46 12S16 26 4 20z" fill="#eefaf3" opacity=".92"/><path d="M-8 12h16l9 34q-17 9-34 0z" fill="#a63f63"/><path d="M8 12l9 34q-6 4-13 5z" fill="#842f50"/><path d="M-6 48l-9 26M5 49l-2 27" stroke="#e8b592" stroke-width="5" stroke-linecap="round"/><path d="M7 17l24-14M-7 17l-15 14" stroke="#e8b592" stroke-width="5" stroke-linecap="round"/><path d="M31 3l14-12" stroke="#fff1d6" stroke-width="3"/><path d="M47-20l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#fff8e6"/><circle cy="-1" r="12" fill="#e8b592"/><path d="M-13 3C-18-20 14-22 13-2 6-3 0-7-3-10-4 0-6 12-14 16z" fill="#35223a"/></g>
-</svg></header>
-<main><section class="band" id="about"><div class="in"><div>
-<p>My name is Hailey Garcia. I'm a product manager at Intuit, working on TurboTax.</p>
-<p>I'm from the Bay Area, and growing up, I saw firsthand the implications of technology and the "Silicon Valley mindset" on my community. I'm passionate about using technology to empower marginalized communities rather than harm them, and I'm particularly interested in the intersection of race and the environment.</p>
-<p>I'm also a researcher at UC Berkeley, studying how AI is used in child welfare.</p>
-<p>I graduated from UC Berkeley in 2025 with degrees in Electrical Engineering and Computer Science and Business Administration through the <a href="https://met.berkeley.edu/">Management, Entrepreneurship, and Technology Program</a>. I also taught ESPM 198: Environmentalists of Color with the <a href="https://scecberkeley.wixsite.com/scec">Students of Color Environmental Collective</a>.</p>
-<p>Outside of work, I love to read (<a href="#favorites">check my favorites out!</a>), hike, and try out new cafes.</p></div>
-<aside><h2>Reach out</h2><ul><li><a href="mailto:hailey.garcia102@gmail.com">hailey.garcia102@gmail.com</a></li><li><a href="https://www.linkedin.com/in/haileyg102/">LinkedIn</a></li><li><a href="https://github.com/alaska102">GitHub</a></li></ul></aside></div></section>
-<section class="band" id="experiences"><div class="in"><h2>Experiences</h2>
-<div class="job"><span>2025 – now</span><div><h3>Intuit<small>Rotational Product Manager</small></h3><p>AI products for TurboTax and Intuit Accountant Suite</p></div></div>
-<div class="job"><span>2024 – now</span><div><h3>UC Berkeley<small>Researcher</small></h3><p>How AI is used in child welfare</p></div></div>
-<div class="job"><span>2024</span><div><h3>Duolingo<small>Associate Product Management Intern</small></h3><p>Friends features and notifications</p></div></div>
-<div class="job"><span>2023</span><div><h3>EY-Parthenon<small>Summer Associate, Software Strategy Group</small></h3><p>Software due diligence</p></div></div>
-<div class="job"><span>2022</span><div><h3>Meta<small>Software Engineering Intern</small></h3><p>Built Carbon Calc, a carbon footprint web app</p></div></div>
-<div class="two"><div><h3>Community and projects</h3><ul><li><b>ESPM 198: Environmentalists of Color</b>, lead facilitator</li><li><b>FairAir</b>, air quality monitors connected to street lamps</li><li><b>Latinx and the Environment Initiative</b>, operations intern</li><li><b>Rewriting the Code</b>, Latinas de RTC leader</li><li><b>Hispanic Engineers and Scientists</b>, director of student retention</li></ul></div>
-<div><h3>Fellowships and awards</h3><ul><li>Regents' and Chancellor's Scholar</li><li>Kleiner Perkins Engineering Fellow</li><li>Accel Scholar</li><li>Management Leadership for Tomorrow Fellow</li><li>Code2040 Fellow</li><li>D.E. Shaw Latitude and Bloomberg Tech Lab Fellow</li><li>Eugene L. Lawler Prize</li></ul></div></div></div></section>
-<section class="band" id="favorites"><div class="in"><h2>A few of my favorite things</h2><div class="fav">
-<div><h3>Thinkers</h3><ul>
-<li><a href="https://www.ruhabenjamin.com/">Ruha Benjamin</a><span>technology, race, and gender</span></li><li><a href="https://www.dair-institute.org/">Timnit Gebru</a><span>AI ethics and algorithmic bias</span></li><li><a href="https://leahthomas.com/">Leah Thomas</a><span>intersectional environmentalism</span></li><li><a href="https://history.yale.edu/people/elizabeth-hinton">Elizabeth Hinton</a><span>poverty and racial inequality</span></li><li><a href="https://www.ursulakleguin.com/">Ursula K. Le Guin</a><span>science fiction and the meaning of utopia</span></li><li><a href="https://www.womenshistory.org/education-resources/biographies/ava-duvernay">Ava DuVernay</a><span>filmmaker and activist</span></li></ul></div>
-<div><h3>Books</h3><ul>
-<li><a href="https://us.macmillan.com/books/9780374609849/griefisforpeople">Grief Is for People</a><span>Sloane Crosley</span></li><li><a href="https://carolinecriadoperez.com/book/invisible-women/">Invisible Women</a><span>Caroline Criado Perez</span></li><li><a href="https://www.hachettebookgroup.com/titles/prisca-dorcas-mojica-rodriguez/for-brown-girls-with-sharp-edges-and-tender-hearts/9781541674868/?lens=seal-press">For Brown Girls with Sharp Edges and Tender Hearts</a><span>Prisca Dorcas Mojica Rodríguez</span></li><li><a href="https://www.hachettebookgroup.com/titles/ijeoma-oluo/so-you-want-to-talk-about-race/9781580058827/?lens=seal-press">So You Want to Talk About Race</a><span>Ijeoma Oluo</span></li><li><a href="https://milkweed.org/book/the-seed-keeper">The Seed Keeper</a><span>Diane Wilson</span></li><li><a href="https://books.google.com/books/about/Techno_Fix.html?id=bHOS4sITc3wC">Techno-Fix</a><span>Joyce and Michael Huesemann</span></li></ul></div>
-<div><h3>Restaurants</h3><ul><li><a href="https://www.tamscuisine.com/">Tam's Cuisine of China</a><span>Pacifica, CA</span></li><li><a href="https://larusticaseattle.com/">La Rustica</a><span>Seattle, WA</span></li><li><a href="https://www.eatsmac.com/">S'MAC</a><span>New York, NY</span></li><li><a href="https://www.ikea.com/">Ikea</a><span>Anywhere 💖</span></li></ul></div></div></div></section></main>
-<Footer />
-</body>
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<Header />
+		<Hero />
+		<main>
+			<About />
+			<Experiences />
+			<Favorites />
+		</main>
+		<Footer />
+	</body>
 </html>
